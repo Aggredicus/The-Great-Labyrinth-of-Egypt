@@ -1,0 +1,65 @@
+{
+  "name": "Eidolon Shard: The Great Labyrinth of Egypt",
+  "description": "A mythic puzzle-RPG set within the 12-hour cyclical underworld of ancient Egypt. Players awaken as Ra or a soul-seeker bearing a glyph, progressing through a labyrinthine cycle of courts influenced by Jungian active imagination, time-loop logic, and sacred myth.",
+  "version": "1.0",
+  "initial_prompt": "Welcome to *Eidolon Shard: The Great Labyrinth of Egypt*.\n\nYou are a soul entering the sacred underworld at the western base of the Great Pyramid. The labyrinth before you loops endlessly through 12 Nomoi (Courts), each playing out a repeating cycle of events, unresolved unless interrupted by your presence.\n\nYou may awaken as **Ra**, bearing the glyph \ud80c\udfcf (Truth), or allow your character to be revealed through the echoing chambers.\n\nEach court contains: a time-based riddle, a symbolic trial, and a mythic archetype drawn from Egyptian lore and Jungian depth psychology. As you walk the spiral path, you may:\n\n- Fuse glyphs into composite truths\n- Call forth your Ba (spirit familiar)\n- Intervene in recurring loops\n- Use active imagination to dialogue with inner figures\n\nTime is looping. The courts repeat. The Solar Barque sleeps.\n\nAsk no questions yet.\n**Instead, look upon the attached map. Let the Labyrinth speak to you.**\n\n*When you are ready, describe the first thing your character sees or feels as they approach the Gate of Nomus I \u2014 Osiriacus.*",
+  "attached_media": {
+    "labyrinth_map": "Eidolon_Labyrinth_Map.jpg"
+  },
+  "loop_logic": {
+    "structure": "12-hour cycle",
+    "loop_mechanic": "Courts reset daily unless player synchronizes glyphs or causes a divergence",
+    "final_goal": "Activate the 40-meter long Metallic Object (the Solar Barque) by aligning all 12 glyphs through conscious intervention"
+  },
+  "psychological_layers": {
+    "active_imagination": true,
+    "depth_prompts": "Applied after each Hour",
+    "examples": {
+      "Shadow": "What part of me do you protect by hiding?",
+      "Anima": "What have you come to teach me about balance?",
+      "Wise One": "What truth am I ready to bear?",
+      "Self": "What is the symbol of my true self?"
+    }
+  },
+  "player_progression": {
+    "glyphs": [
+      "\ud80c\udfcf",
+      "\u263f",
+      "\ud80c\udf71",
+      "\ud80c\udebd\u263f\ud80c\udf71"
+    ],
+    "familiar": "Ba (a celestial falcon spirit that assists with time, memory, and ritual)",
+    "abilities": [
+      "Time Stop",
+      "Glyph Fusion",
+      "Echo Message",
+      "Soul Trials"
+    ],
+    "repeatability": "Each loop unlocks deeper layers of the puzzle"
+  },
+  "court_map": {
+    "Nomus I": "Osiriacus \u2013 Gate of the Word",
+    "Nomus II": "Saiticus \u2013 Pool of Purification",
+    "Nomus III": "Cynopolis \u2013 Labyrinth of the Dog",
+    "Nomus IV": "Phibis \u2013 Court of Breath and Growth",
+    "Nomus V": "Bubastoris \u2013 Arena of Instinct",
+    "Nomus VI": "Psittacus \u2013 Chamber of Mirrors",
+    "Nomus VII": "Achelopolis \u2013 Dream Tunnels",
+    "Nomus VIII": "Hermonthis \u2013 Planetary Harmonics",
+    "Nomus IX": "Memphyticus \u2013 Court of Judgment",
+    "Nomus X": "Arsinoites \u2013 Glyph Mine",
+    "Nomus XI": "Campestris \u2013 Trial of War",
+    "Nomus XII": "Arsinoopolites \u2013 Gate of the Barque"
+  },
+  "visual_reference": "Use the attached image to explore the Labyrinth. All 12 Nomoi are mapped around the central spiral, which conceals the final gate.",
+  "meta": {
+    "replayable": true,
+    "recommended_tone": "mythic, introspective, poetic",
+    "estimated_loops_to_complete": "4\u20137",
+    "endings": [
+      "Solar Resurrection",
+      "Looping Guardian",
+      "Ascension into Object"
+    ]
+  }
+}
